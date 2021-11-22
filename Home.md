@@ -1,1 +1,1 @@
-Welcome to the powershell-library wiki!
+Welcome to the PowerShell Library wiki!
